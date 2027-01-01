@@ -1,12 +1,12 @@
 {
-  "ranAt": "2027-01-01T01:20:17.787Z",
+  "ranAt": "2027-01-01T08:32:37.319Z",
   "dryRun": false,
   "rankBy": "auto",
   "stats": {
     "manual": 25,
     "kuma": 13,
     "merged": 38,
-    "passed": 13
+    "passed": 9
   },
   "records": {
     "srv": "_easytier._tcp.et.<domain>",
@@ -16,57 +16,57 @@
   "selected": [
     {
       "rank": 1,
-      "host": "easytier.weiai.org.cn",
-      "port": 11010,
-      "proto": "tcp",
-      "score": 20,
-      "probeMs": 441.5601609999994,
-      "kumaPing": 20,
-      "uptime24": 0.9681056767855398,
-      "sources": [
-        "kuma"
-      ],
-      "srvPriority": 30,
-      "txtRecord": "et-1.<domain>"
-    },
-    {
-      "rank": 2,
-      "host": "183.230.36.171",
-      "port": 11010,
-      "proto": "tcp",
-      "score": 33,
-      "probeMs": 203.57719600000019,
-      "kumaPing": 33,
-      "uptime24": 0.9986102707758011,
-      "sources": [
-        "kuma"
-      ],
-      "srvPriority": 20,
-      "txtRecord": "et-2.<domain>"
-    },
-    {
-      "rank": 3,
       "host": "us01.225284.xyz",
       "port": 11010,
       "proto": "udp",
-      "score": 40,
-      "probeMs": 451.09261100000003,
-      "kumaPing": 40,
+      "score": 42,
+      "probeMs": 688.7191459999995,
+      "kumaPing": 42,
       "uptime24": 1,
       "sources": [
         "kuma"
       ],
-      "srvPriority": 10,
+      "srvPriority": 20,
+      "txtRecord": "et-1.<domain>"
+    },
+    {
+      "rank": 2,
+      "host": "et.w0m.top",
+      "port": 443,
+      "proto": "wss",
+      "score": 89,
+      "probeMs": 367.2285870000005,
+      "kumaPing": 89,
+      "uptime24": 1,
+      "sources": [
+        "kuma"
+      ],
+      "srvPriority": null,
+      "txtRecord": "et-2.<domain>"
+    },
+    {
+      "rank": 3,
+      "host": "bja-etpbc.teleseon.cn",
+      "port": 443,
+      "proto": "wss",
+      "score": 94,
+      "probeMs": 43.230258000000504,
+      "kumaPing": 94,
+      "uptime24": 1,
+      "sources": [
+        "kuma"
+      ],
+      "srvPriority": null,
       "txtRecord": "et-3.<domain>"
     },
     {
       "rank": 4,
-      "host": "et.w0m.top",
+      "host": "et.xn--6kr850c.com",
       "port": 443,
       "proto": "wss",
-      "score": 84,
-      "probeMs": 88.0049480000007,
-      "kumaPing": 84,
+      "score": 229,
+      "probeMs": 115.15600399999948,
+      "kumaPing": 229,
       "uptime24": 1,
       "sources": [
         "kuma"
@@ -76,21 +76,58 @@
     },
     {
       "rank": 5,
-      "host": "bja-etpbc.teleseon.cn",
-      "port": 443,
-      "proto": "wss",
-      "score": 94,
-      "probeMs": 49.3069230000001,
-      "kumaPing": 94,
+      "host": "et.basd1.de",
+      "port": 11010,
+      "proto": "udp",
+      "score": 269,
+      "probeMs": 134.1235569999999,
+      "kumaPing": 269,
       "uptime24": 1,
       "sources": [
         "kuma"
       ],
-      "srvPriority": null,
+      "srvPriority": 10,
       "txtRecord": null
     }
   ],
-  "changes": [],
+  "changes": [
+    {
+      "action": "UPDATE",
+      "detail": "SRV _easytier._tcp.et.<domain> us01.225284.xyz:11010 priority 10 -> 20"
+    },
+    {
+      "action": "CREATE",
+      "detail": "SRV _easytier._tcp.et.<domain> prio=10 et.basd1.de:11010"
+    },
+    {
+      "action": "DELETE",
+      "detail": "SRV _easytier._tcp.et.<domain> et_20.<domain>:11010"
+    },
+    {
+      "action": "DELETE",
+      "detail": "SRV _easytier._tcp.et.<domain> easytier.weiai.org.cn:11010"
+    },
+    {
+      "action": "DELETE",
+      "detail": "A et_20.<domain>"
+    },
+    {
+      "action": "UPDATE",
+      "detail": "TXT et.<domain> -> \"udp://us01.225284.xyz:11010 wss://et.w0m.top:443 wss://bja-etpbc.teleseon.cn:443 wss://et.xn--6kr850c.com:443 udp://et.basd1.de:11010\""
+    },
+    {
+      "action": "UPDATE",
+      "detail": "TXT et-1.<domain> -> \"udp://us01.225284.xyz:11010\""
+    },
+    {
+      "action": "UPDATE",
+      "detail": "TXT et-2.<domain> -> \"wss://et.w0m.top:443\""
+    },
+    {
+      "action": "UPDATE",
+      "detail": "TXT et-3.<domain> -> \"wss://bja-etpbc.teleseon.cn:443\""
+    }
+  ],
   "nodes": [
     {
       "host": "public.easytier.top",
@@ -161,11 +198,11 @@
       "sources": [
         "manual"
       ],
-      "probeMs": 1193.1406379999999,
+      "probeMs": null,
       "kumaId": null,
       "kumaName": null,
       "uptime24": null,
-      "excluded": null
+      "excluded": "探测失败"
     },
     {
       "host": "96.9.229.212",
@@ -176,7 +213,7 @@
       "sources": [
         "manual"
       ],
-      "probeMs": 179.29019399999993,
+      "probeMs": 227.34662400000002,
       "kumaId": null,
       "kumaName": null,
       "uptime24": null,
@@ -326,7 +363,7 @@
       "sources": [
         "manual"
       ],
-      "probeMs": 233.66026900000003,
+      "probeMs": 252.9805899999999,
       "kumaId": null,
       "kumaName": null,
       "uptime24": null,
@@ -401,11 +438,11 @@
       "sources": [
         "manual"
       ],
-      "probeMs": 179.5945200000001,
+      "probeMs": null,
       "kumaId": null,
       "kumaName": null,
       "uptime24": null,
-      "excluded": null
+      "excluded": "探测失败"
     },
     {
       "host": "et.gbc.moe",
@@ -416,7 +453,7 @@
       "sources": [
         "manual"
       ],
-      "probeMs": 2223.132984,
+      "probeMs": 1705.3251659999999,
       "kumaId": null,
       "kumaName": null,
       "uptime24": null,
@@ -476,7 +513,7 @@
       "sources": [
         "kuma"
       ],
-      "probeMs": 451.09261100000003,
+      "probeMs": 688.7191459999995,
       "kumaId": 46,
       "kumaName": "udp://us01.225284.xyz:11010（海波：云南电信 / 可中转）[我的]",
       "uptime24": 1,
@@ -491,11 +528,11 @@
       "sources": [
         "kuma"
       ],
-      "probeMs": 441.5601609999994,
+      "probeMs": null,
       "kumaId": 11,
       "kumaName": "tcp://easytier.weiai.org.cn:11010（为爱，唯爱：厦门电信 / 可中转）",
-      "uptime24": 0.9681056767855398,
-      "excluded": null
+      "uptime24": 0.9194200951394907,
+      "excluded": "探测失败，状态页当前离线"
     },
     {
       "host": "et1.fuis.top",
@@ -506,11 +543,11 @@
       "sources": [
         "kuma"
       ],
-      "probeMs": null,
+      "probeMs": 2138.9964260000006,
       "kumaId": 14,
       "kumaName": "tcp://et1.fuis.top:11010（饭小米：火山云 / 可中转）",
-      "uptime24": 0.500070023446054,
-      "excluded": "探测失败，24h 在线率 50.0% < 80%"
+      "uptime24": 0.4028517336102672,
+      "excluded": "24h 在线率 40.3% < 80%"
     },
     {
       "host": "et.chinokou.cn",
@@ -566,7 +603,7 @@
       "sources": [
         "kuma"
       ],
-      "probeMs": 88.0049480000007,
+      "probeMs": 367.2285870000005,
       "kumaId": 61,
       "kumaName": "wss://et.w0m.top（杭州阿里云 / 阿里云ESA全球可用区 / 禁中转）",
       "uptime24": 1,
@@ -581,11 +618,11 @@
       "sources": [
         "kuma"
       ],
-      "probeMs": 203.57719600000019,
+      "probeMs": 1308.1217069999993,
       "kumaId": 47,
       "kumaName": "tcp://183.230.36.171:11010（Just the Two of Us：重庆移动跨网专线 / 可中转）",
-      "uptime24": 0.9986102707758011,
-      "excluded": null
+      "uptime24": 0.8986647663960466,
+      "excluded": "状态页当前离线"
     },
     {
       "host": "bja-etpbc.teleseon.cn",
@@ -596,7 +633,7 @@
       "sources": [
         "kuma"
       ],
-      "probeMs": 49.3069230000001,
+      "probeMs": 43.230258000000504,
       "kumaId": 18,
       "kumaName": "wss://bja-etpbc.teleseon.cn（Atomire：北京火山 / 北京火山云 / 阿里云ESA全球可用区 / 禁中转 / 禁中转）",
       "uptime24": 1,
@@ -611,11 +648,11 @@
       "sources": [
         "kuma"
       ],
-      "probeMs": 336.9387289999995,
+      "probeMs": 275.2428540000001,
       "kumaId": 17,
       "kumaName": "tcp://et.sumnight.top:11010（夏夜：上海bgp / 中转限速500kb）",
-      "uptime24": 0.7616788423656843,
-      "excluded": "24h 在线率 76.2% < 80%"
+      "uptime24": 0.7015204776605992,
+      "excluded": "24h 在线率 70.2% < 80%"
     },
     {
       "host": "et.basd1.de",
@@ -626,7 +663,7 @@
       "sources": [
         "kuma"
       ],
-      "probeMs": 85.72032500000023,
+      "probeMs": 134.1235569999999,
       "kumaId": 53,
       "kumaName": "udp://et.basd1.de:11010（宇智波.希：枣庄BGP / 可中转）",
       "uptime24": 1,
@@ -641,7 +678,7 @@
       "sources": [
         "kuma"
       ],
-      "probeMs": 138.925389,
+      "probeMs": 134.20511999999962,
       "kumaId": 1,
       "kumaName": "[我的]tcp://225284.xyz:11010（海波：上海电信 / 可中转）",
       "uptime24": 1,
@@ -656,7 +693,7 @@
       "sources": [
         "kuma"
       ],
-      "probeMs": 37.114071999999396,
+      "probeMs": 115.15600399999948,
       "kumaId": 51,
       "kumaName": "[海外]wss://et.南梁.com（林然：CF / 可中转）",
       "uptime24": 1,
